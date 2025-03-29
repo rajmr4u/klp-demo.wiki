@@ -9,7 +9,12 @@ Welcome to the Project Klp Assignment. This space contains all necessary documen
 1. ###  Contributing
 
 # Introduction
-This project is klp assignment to evaluate developer skills 
+This project is klp assignment to evaluate developer skills . There are 2 tasks.
+
+TASK 1 :- Create the Spring boot application to do the CREATE and READ operations in H2 Database with rest API
+
+TASK 2 :- Create Spring boot application to consume the external rest service and display the results.
+
 # Installation
 To install the project, follow these steps:
 
