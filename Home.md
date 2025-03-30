@@ -42,14 +42,15 @@ Navigate to Product directory and run below command
 
 mvn spring-boot:run
 
-Usage any of the API Testing tool to access application
+Usage any of the API Testing tool or CURL operations to access application
 
 ### TASK 1
 Add the new User into the Database and restive the data from data base. Data is stored in memory does not persist in physical storage.
-Below URL to add the USER into Database 
-Adding the user details. 
-Applicable User types are ADMIN or USER
-email should be unique.
+Below URL to add the USER into Database.
+ 
+* Applicable User types are ADMIN or USER.
+* Email should be unique.
+
 http://localhost:8080/user Using POST Method
 
 
