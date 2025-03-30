@@ -59,10 +59,15 @@ To Retrieve all the User details from Database use the GET method with below URL
 http://localhost:8080/user
 ![image](https://github.com/user-attachments/assets/6896b884-0a6f-495d-ac83-f6687ec1ff19)
 
-To Retrieve specific the User details from Database use the GET method with optional parameter value below URL
+To Retrieve specific the User details from Database use the GET method with optional parameter with id 
 http://localhost:8080/user/{id}
 
 ![image](https://github.com/user-attachments/assets/d959c91c-dcb9-43c7-a15a-b5d1bed7be35)
+
+To Retrieve specific the User details from Database by using type filter as optional parameter 
+http://localhost:8080/user?type-filter=USER
+
+![image](https://github.com/user-attachments/assets/d19ae289-369d-43aa-acf1-60701a1b4193)
 
 ### TASK 2
 Access the details from third party service and show to the user. 
