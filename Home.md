@@ -10,7 +10,7 @@ Welcome to the Project Klp Assignment. This space contains all necessary documen
 # Introduction
 This project is klp assignment to evaluate developer skills . There are 2 tasks.
 
-TASK 1 :- Create the Spring boot application to do the CREATE and READ operations in H2 Database with rest API
+TASK 1 :- Create the Spring boot application to CREATE and READ operations in H2 Database with rest API
 
 TASK 2 :- Create Spring boot application to consume the external rest service and display the results.
 
@@ -38,7 +38,8 @@ Java 21
 
 After installation, you can start using the project with the following commands:
 
-Navigate to Product directory and run below command 
+Navigate to Product directory and run below command
+
 mvn spring-boot:run
 
 Usage any of the API Testing tool to access application
