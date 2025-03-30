@@ -23,11 +23,14 @@ git clone https://github.com/rajmr4u/klp-demo.git
 
 Navigate to the project directory:
 
-cd klp-demo
+klp-demo
 
 Install dependencies:
 
+GIT
+
 MAVEN
+
 Java 21
 
 
