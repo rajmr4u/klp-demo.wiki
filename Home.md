@@ -59,22 +59,22 @@ http://localhost:8080/user Using POST Method
 To Retrieve all the User details from Database use the GET method with below URL
 
 http://localhost:8080/user
-![image](https://github.com/user-attachments/assets/6896b884-0a6f-495d-ac83-f6687ec1ff19)
+![image](https://github.com/user-attachments/assets/86a9c070-1355-457f-9d04-3a3fab8e66bb)
 
 To Retrieve specific the User details from Database use the GET method with optional parameter with id 
 http://localhost:8080/user/{id}
 
-![image](https://github.com/user-attachments/assets/d959c91c-dcb9-43c7-a15a-b5d1bed7be35)
+![image](https://github.com/user-attachments/assets/c81945f3-7b26-42a7-a3ec-4e94ddb3c0e4)
 
 To Retrieve specific the User details from Database by using type filter as optional parameter 
 http://localhost:8080/user?type-filter=USER
 
-![image](https://github.com/user-attachments/assets/d19ae289-369d-43aa-acf1-60701a1b4193)
+![image](https://github.com/user-attachments/assets/f52e990c-df28-40e3-a97b-8fd814b7585a)
 
 ### TASK 2
 Access the details from third party service and show to the user. 
 
 http://localhost:8080/county/42
 
-![image](https://github.com/user-attachments/assets/87c1edfb-f1a1-477a-813f-afb56bdc931b)
+![image](https://github.com/user-attachments/assets/fc1e6b6b-9049-4cfb-959e-0ac24ceb46cb)
 
